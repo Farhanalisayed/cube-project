@@ -1,0 +1,162 @@
+.container {
+    background-color: #fff;
+    margin: 0 auto;
+}
+
+/* Header */
+.collection-header {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.collection-header h1 {
+    font-size: 36px;
+    color:#032E15;
+    font-weight: 600;
+}
+
+/* Main Content */
+.main-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+    padding: 60px;
+}
+
+.left-section {
+    flex: 1;
+    padding: 40px;
+    padding-left: 0px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    font-size: 2rem;
+    color: #0F5132;
+    font-weight: bold;
+}
+
+.dash {
+    width: 30px;
+    height: 2px;
+    background-color: #198754;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: #666;
+    /* margin-bottom: 40px; */
+    max-width: 80%;
+}
+
+.cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.card {
+  border: 1px solid#CDCDCD;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+}
+
+.description {
+  display: none;
+  padding: 24px;
+  color: #666666;
+}
+
+
+.card:hover {
+    background-color: #f2f3f4;
+}
+
+.card h3 {
+    font-size: 20px;
+    color: #032E15;
+    font-weight: 700;
+}
+
+.toggle-btn {
+    font-size: 1.5rem;
+    color:#032E15;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+/* Right Section */
+.right-section {
+    flex: 0 0 500px;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Stats Footer */
+.stats-footer {
+    display: flex;
+    justify-content: space-around;
+    background-image: linear-gradient(#032E15, #016630);
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-right: 80px;
+    padding-left: 80px;
+    color: white;
+}
+
+.stat-item {
+    text-align: center;
+    flex: 1;
+    max-width: 20%;
+}
+
+.progress-circle {
+    font-size: 40px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.stat-item p {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .right-section {
+        flex: none;
+        order: -1;
+    }
+    
+    .stats-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}

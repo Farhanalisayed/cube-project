@@ -1,0 +1,727 @@
+.product-container {
+  padding: 60px;
+  background: #fff;
+}
+
+.product-container {
+  display: flex;
+  gap: 50px;
+}
+
+/* GALLERY */
+.gallery {
+  width: 45%;
+}
+
+/* .main-image {
+  display: flex;
+  gap: 10px;
+  background: #f4f4f4;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.main-image img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+} */
+
+
+.main-image {
+  height: 600px;
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 20px;
+  background-image: url("assets/selected-perfume.png");
+  background-size: cover;
+  aspect-ratio: 16/9;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main-image button {
+  background-color: transparent;
+  border:1px solid #000;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;       /* KEY */
+  display: flex;            /* centers icon/text */
+  align-items: center;
+  justify-content: center;
+  padding: 0;               /* prevent distortion */
+  box-sizing: border-box;
+
+}
+
+.main-image button img {
+  height: 14px;
+  width: 14px;
+}
+
+
+.nav {
+  align-self: self-end;
+  background: white;
+  border: none;
+  font-size: 22px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-bottom: 5px;
+}
+
+.dots {
+  align-self: self-end;
+  margin-bottom: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.dot.active {
+  background: #2e7d32;
+}
+/* 
+.left { left: 10px; }
+.right { right: 10px; } */
+
+.thumbnails-container{
+  min-width: 100%;
+}
+
+.thumbnails {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* @media screen and (max-width: 1400px) {
+  .thumbnails {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+} */
+
+.thumbnails img {
+  min-width: 130px;
+  min-height: 130px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.thumbnails img:hover {
+  border-color: #2e7d32;
+}
+
+/* DETAILS */
+.details {
+  width: 55%;
+}
+
+.details h2 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #032E15;
+  margin-bottom: 8px;
+}
+
+.rating {
+  font-size: 13px;
+  color: #032E15;
+  font-weight: 300;
+}
+
+.desc {
+  margin: 15px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.frangrance-label{
+    background-color: #F9F9F9;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    width: 120px;
+    padding: 7px;
+}
+
+.choose-img{
+    align-self: center;
+}
+
+/* SUBSCRIPTION */
+.subscription {
+  border: 1px solid #e2e2e2;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.sub-header {
+  background: #2e7d32;
+  color: #fff;
+  padding: 6px;
+  text-align: center;
+  font-size: 12px;
+  border-radius: 12px 12px 0 0;
+}
+
+.sub-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.sub-row.active {
+  background: #f0fff4;
+}
+
+.choose, .included {
+  padding: 12px;
+}
+
+.fragrance {
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.include-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.subscription-box {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+
+.plan-cont{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  /* margin-bottom: 15px; */
+  /* border-bottom: 1px solid #ddd; */
+  /* margin: 15px 0; */
+}
+
+/* ONLY when plan is active */
+.plan-cont:has(.plan.active)::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  border-bottom: 1px solid #919798;
+  /* LEFT & RIGHT PADDING FOR BORDER */
+  left: 30px;
+  right: 10px;
+  height: 1px;
+}
+
+.plan {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  /* margin-bottom: 10px; */
+  cursor: pointer;
+}
+
+.plan-text {
+  font-size: 20px;
+  font-weight: 300;
+  color: #032E15;
+}
+
+.plan input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #016630;
+  margin-right: 10px;
+  display: inline-grid;
+  place-content: center;
+  cursor: pointer;
+}
+
+/* inner dot */
+.plan input[type="radio"]::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.2s ease-in-out;
+  /* GRADIENT */
+  background: linear-gradient(
+    to top,
+    #016630,
+    #032E15
+  );
+}
+
+/* checked state */
+.plan input[type="radio"]:checked::before {
+  transform: scale(1);
+}
+
+/* .plan.active {
+  background: #f3fff6;
+} */
+
+.price {
+  font-size: 20px;
+  color: #032E15;
+  font-weight: 700;
+}
+
+del{
+  color:#B8B8B8;
+  font-weight: 300;
+  font-size: 20px;
+  margin-left: 2px;
+}
+
+.plan-content{
+  padding-left: 30px;
+}
+
+.plan-content h4 {
+  color: #032E15;
+  font-size: 16px;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.fragrance-grid {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.frag {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px;
+  text-align: center;
+  position: relative;
+}
+
+.frag img {
+  height: 80px;
+}
+
+.frag.active {
+  border: 2px solid #2e7d32;
+}
+
+.frag-badge {
+  position: absolute;
+  top: -6px;
+  right: 6px;
+  background-image: linear-gradient(to top, #016630, #032E15);
+  color: white;
+  font-size: 7px;
+  font-weight: 700;
+  padding: 1px 4px;
+  border-bottom-right-radius: 5px;
+  border-top-left-radius: 5px;
+}
+
+.included {
+  margin-top: 15px;
+}
+
+/* INCLUDED BOX */
+.include-box {
+  display: flex;
+  gap: 12px;
+}
+
+.include-box {
+  display: flex;
+  gap: 12px;
+}
+
+.include-box span {
+  font-size: 16px;
+  font-weight: 300;
+  color: #6F7577;
+}
+
+.include-box div {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.include-box img {
+  height: 120px;
+  width: 70px;
+  /* margin: 4px; */
+}
+
+
+.include-cont {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.include-cont img {
+  align-self: center;
+}
+
+#first-cont {
+  width: 150px;
+}
+
+#second-cont {
+  width: 300px;
+}
+
+b {
+  font-weight: 700;
+  color: #000;
+}
+
+.inline {
+  align-self: center;
+  display: flex;
+  gap: 30px;
+  border: none !important;
+}
+
+.inline img {
+  height: 90px;
+  width: 50px;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #cfcfcf;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #2e7d32;
+}
+
+/* MOST POPULAR */
+.most-popular {
+  background: linear-gradient(to right,#00C950, #008236, #032E15);
+  color: #fff;
+  text-align: center;
+  padding: 6px;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 6px 6px 0 0;
+  margin: -16px -16px 12px;
+}
+
+/* FRAGRANCE CARDS */
+.frangrance-label {
+  background:#F9F9F9;
+  border-radius: 5px;
+  padding: 10px;
+  text-align: center;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.frangrance-label img {
+  height: 90px;
+  width: 50px;
+  align-self: center;
+}
+
+.frangrance-label input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #919798;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* inner dot */
+.frangrance-label input[type="radio"]::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.2s ease-in-out;
+  background-color: #99aeb6;
+}
+
+/* checked state */
+.frangrance-label input[type="radio"]:checked::before {
+  transform: scale(1);
+}
+
+/* .frangrance-label.active {
+  border: 1px solid #2e7d32;
+} */
+
+.label-cont{
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.label-cont span{
+  font-size: 13px;
+  font-weight: 300;
+  color: #919798;
+}
+
+/* BENEFITS */
+.benefits li {
+  display: flex;
+  align-items: center;
+  color: #032E15;
+  font-weight: 300;
+  gap: 5px;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.benefits {
+  list-style: none;
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+/* BUTTON */
+.add-cart {
+  background-image: linear-gradient(to top, #016630, #032E15);
+  border-radius: 30px;
+  width: 100%;
+  color: white;
+  padding: 14px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* =======================
+   MOBILE STYLES
+   ======================= */
+@media (max-width: 900px) {
+
+  /* MAIN LAYOUT */
+  .product-container {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  /* GALLERY */
+  .gallery {
+    width: 100%;
+  }
+
+  .main-image {
+    height: auto;
+    min-height: 280px;
+    aspect-ratio: 1 / 1;
+    padding-left: 12px;
+    padding-right: 12px;
+    border-radius: 16px;
+  }
+
+  .main-image button {
+    height: 34px;
+    width: 34px;
+  }
+
+  .main-image button img {
+    height: 12px;
+    width: 12px;
+  }
+
+  /* THUMBNAILS */
+  .thumbnails {
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 6px;
+  }
+
+  .thumbnails img {
+    min-width: 90px;
+    min-height: 90px;
+  }
+
+  /* DETAILS */
+  .details {
+    width: 100%;
+  }
+
+  .details h2 {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .rating {
+    font-size: 12px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+
+  /* SUBSCRIPTION */
+  .subscription {
+    margin: 16px 0;
+  }
+
+  .sub-row {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  /* PLAN */
+  .plan-cont {
+    /* flex-direction: column;
+    align-items: flex-start; */
+    margin-bottom: 10px;
+  }
+
+  .plan-text,
+  .price,
+  del {
+    font-size: 16px;
+  }
+
+  .plan-content {
+    padding-left: 0;
+  }
+
+
+  /* FRAGRANCE GRID */
+  .fragrance-grid {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 10px;
+  }
+
+  .frag {
+    min-width: 90px;
+    overflow: visible;
+  }
+  .frag-badge {
+    position: absolute;
+    top: -2px;
+    right: 4px;
+    font-size: 6px;
+    padding: 1px 3px;
+  }
+
+  .frag img {
+    height: 60px;
+  }
+
+  /* INCLUDED BOX */
+  .include-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #first-cont,
+  #second-cont {
+    width: 100%;
+  }
+
+  .include-box img {
+    height: 90px;
+    width: auto;
+  }
+
+  /* INLINE IMAGES */
+  .inline {
+    gap: 16px;
+  }
+
+  .inline img {
+    height: 70px;
+    width: auto;
+  }
+
+  /* MOST POPULAR */
+  .most-popular {
+    font-size: 14px;
+    padding: 4px;
+  }
+
+  /* FRAGRANCE LABEL */
+  .frangrance-label {
+    position: relative;
+    padding: 8px;
+  }
+
+  .frangrance-label img {
+    height: 70px;
+    width: auto;
+  }
+
+  .label-cont span {
+    font-size: 12px;
+  }
+
+  /* BENEFITS */
+  .benefits li {
+    font-size: 12px;
+  }
+
+  /* BUTTON */
+  .add-cart {
+    font-size: 14px;
+    padding: 12px;
+  }
+}

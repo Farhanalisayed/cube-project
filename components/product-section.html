@@ -1,0 +1,180 @@
+<div class="product-div">
+    <div class="product-container">
+      <!-- LEFT: IMAGE GALLERY -->
+      <div class="gallery">
+        <div class="main-image" id="mainImage">
+            <button class="nav left" onclick="prevSlide()">
+              <img src="assets/left.svg" />
+            </button>
+
+            <div class="dots" id="dots"></div>
+
+            <button class="nav right" onclick="nextSlide()">
+              <img src="assets/right.svg" />
+            </button>
+        </div>
+
+        <div class="thumbnails-container">
+          <div class="thumbnails" id="thumbnails">
+            <img src="assets/listed-img1.svg" onclick="changeImg(this)" alt="Thumbnail 1" />
+            <img src="assets/listed-img2.svg" onclick="changeImg(this)" alt="Thumbnail 2" />
+            <img src="assets/listed-img3.svg" onclick="changeImg(this)" alt="Thumbnail 3" />
+            <img src="assets/listed-img4.svg" onclick="changeImg(this)" alt="Thumbnail 4" />
+            <img src="assets/listed-img1.svg" onclick="changeImg(this)" alt="Thumbnail 1" />
+            <img src="assets/listed-img2.svg" onclick="changeImg(this)" alt="Thumbnail 2" />
+            <img src="assets/listed-img3.svg" onclick="changeImg(this)" alt="Thumbnail 3" />
+            <img src="assets/listed-img4.svg" onclick="changeImg(this)" alt="Thumbnail 4" />
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: DETAILS -->
+      <div class="details">
+        <h2>GTG Perfumes</h2>
+
+        <div class="rating">
+          <img src="assets/star.svg" />
+          <img src="assets/star.svg" />
+          <img src="assets/star.svg" />
+          <img src="assets/star.svg" />
+          <img src="assets/star.svg" />
+          <span>4.7 (999+ reviews)</span></div>
+
+        <p class="desc">
+          Experience the timeless allure backed by modern artistry, captured in
+          every bottle of our fragrances.
+        </p>
+
+        <!-- SUBSCRIPTION WRAPPER -->
+        <div class="subscription-box">
+          <!-- SINGLE -->
+          <div class="plan-cont">
+            <label class="plan active">
+              <input type="radio" name="plan" checked onchange="togglePlan('single')" />
+              <span>Single Subscription</span>
+            </label>
+            <span class="price">$99.99 <del>$146</del></span>
+          </div>
+
+          <!-- SINGLE CONTENT -->
+          <div id="singlePlan" class="plan-content">
+            <h4>Choose Fragrance</h4>
+            <div class="fragrance-grid">
+              <div class="frangrance-label active">
+                <span class="badge">BEST-SELLER</span>
+                <label><input type="radio" name="singleFrag" checked />
+                  Original</label>
+                <img src="assets/Image_grey.png" />
+              </div>
+              <div class="frangrance-label">
+                <label><input type="radio" name="singleFrag" /> Lily</label>
+                <img src="assets/Image_purple.png" />
+              </div>
+              <div class="frangrance-label">
+                <label><input type="radio" name="singleFrag" /> Rose</label>
+                <img src="assets/Image_orange.png" />
+              </div>
+            </div>
+
+            <div class="included">
+              <h4>What’s Included</h4>
+
+              <div class="include-box">
+                <div>
+                  <span>Every 30 Days</span>
+                  <img src="assets/Image_grey.png" />
+                </div>
+                <div>
+                  <span>One Time <b>(Free)</b></span>
+                  <img src="assets/Image_grey.png" />
+                  <img src="assets/Image_purple.png" />
+                  <img src="assets/Image_orange.png" />
+                </div>
+              </div>
+
+              <ul class="benefits">
+                <li>✔ 1 Bottle Shipped Monthly</li>
+                <li>✔ Free Sampler For All Fragrances</li>
+                <li>✔ 50% OFF Shipping</li>
+                <li>✔ Pause or Cancel Anytime</li>
+                <li>✔ 28 Day Money Back Guarantee</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- DOUBLE -->
+          <div class="plan-cont">
+            <label class="plan">
+              <input type="radio" name="plan" onchange="togglePlan('double')" />
+              <span>Double Subscription</span>
+            </label>
+            <span class="price">$169.99 <del>$246</del></span>
+          </div>
+
+          <!-- DOUBLE CONTENT -->
+          <div id="doublePlan" class="plan-content hidden">
+            <h4>Choose Fragrance 1</h4>
+            <div class="fragrance-grid">
+              <div class="frag active">
+                <span class="badge">BEST-SELLER</span>
+                <img src="assets/Image_grey.png" />
+                <label><input type="radio" name="double1" checked /> Original</label>
+              </div>
+              <div class="frag">
+                <img src="assets/Image_purple.png" />
+                <label><input type="radio" name="double1" /> Lily</label>
+              </div>
+              <div class="frag">
+                <img src="assets/Image_orange.png" />
+                <label><input type="radio" name="double1" /> Rose</label>
+              </div>
+            </div>
+
+            <h4>Choose Fragrance 2</h4>
+            <div class="fragrance-grid">
+              <div class="frag active">
+                <span class="badge">BEST-SELLER</span>
+                <img src="assets/Image_grey.png" />
+                <label><input type="radio" name="double2" checked /> Original</label>
+              </div>
+              <div class="frag">
+                <img src="assets/Image_purple.png" />
+                <label><input type="radio" name="double2" /> Lily</label>
+              </div>
+              <div class="frag">
+                <img src="assets/Image_orange.png" />
+                <label><input type="radio" name="double2" /> Rose</label>
+              </div>
+            </div>
+
+            <div class="included">
+              <h4>What’s Included</h4>
+
+              <div class="include-box">
+                <div>
+                  <span>Every 30 Days</span>
+                  <img src="assets/Image_grey.png" />
+                </div>
+                <div>
+                  <span>One Time <b>(Free)</b></span>
+                  <img src="assets/Image_grey.png" />
+                  <img src="assets/Image_purple.png" />
+                  <img src="assets/Image_orange.png" />
+                </div>
+              </div>
+
+              <ul class="benefits">
+                <li>✔ 1 Bottle Shipped Monthly</li>
+                <li>✔ Free Sampler For All Fragrances</li>
+                <li>✔ 50% OFF Shipping</li>
+                <li>✔ Pause or Cancel Anytime</li>
+                <li>✔ 28 Day Money Back Guarantee</li>
+              </ul>
+            </div>
+          </div>
+
+          <button class="add-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>

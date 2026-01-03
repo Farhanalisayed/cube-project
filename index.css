@@ -1,0 +1,270 @@
+@import url("components/product-section.css");
+@import url("components/collection.css");
+@import url("components/table.css");
+@import url("components/footer.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #d9f1ff, #ffffff);
+}
+
+.top-section{
+  background-image:url('/assets/Image_bg.png');
+  background-size: cover;
+  aspect-ratio: 18/9;
+  background-position: center;
+  background-repeat: no-repeat;
+  max-height: 100%;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  background: linear-gradient(to top, #5ead9c, #3f6c62);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+}
+
+/* .nav-links img {
+  
+} */
+
+.nav-links a {
+  text-decoration: none;
+  color: #162456;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.nav-btn {
+  background-image:linear-gradient(to top, #016630, #032E15);
+  color: #fff;
+  padding: 12px 40px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.right-sec {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-image: linear-gradient(to top, #5ead9c,  #3f6c62);
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 300;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+  width: fit-content;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  color:#032E15;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 25px;
+}
+
+.stats h2 {
+  font-size: 72px;
+  font-weight: 700;
+  background: linear-gradient(to top, #5ead9c, #3f6c62);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+.stats p {
+  font-size: 22px;
+  font-weight: 300;
+  color: #000;
+}
+
+.cta-btn {
+  background-image: linear-gradient(to top, #016630, #032E15);
+  color: #fff;
+  padding: 12px 40px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.hero-image img {
+  max-width: 320px;
+  object-fit: contain;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 26px;
+  height: 3px;
+  background: #032E15;
+  border-radius: 2px;
+}
+
+.mobile-popup {
+  position: absolute;
+  top: 70px;
+  right: 20px;
+
+  width: 220px;
+  background: #fff;
+
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+
+  display: none;
+  flex-direction: column;
+  padding: 12px 0;
+
+  z-index: 1000;
+}
+
+.mobile-popup a {
+  padding: 12px 18px;
+  font-size: 16px;
+  color: #032E15;
+  text-decoration: none;
+}
+
+.mobile-popup a:hover {
+  background: #f3f7f6;
+}
+
+.mobile-popup.active {
+  display: flex;
+}
+
+@media (max-width: 900px) {
+  .top-section {
+    aspect-ratio: 1;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 32px 24px;
+    text-align: center;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .badge {
+    margin: 0 auto 16px;
+  }
+
+  .navbar {
+    padding: 18px 24px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    padding: 20px 0;
+    display: none; /* hidden by default */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .right-sec {
+    display: none; /* optional: hide on mobile */
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+   .stats {
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .stats h2 {
+    font-size: 42px;
+  }
+
+  .stats p {
+    font-size: 16px;
+  }
+
+   .hero-image img {
+    max-width: 220px;
+    margin-top: 24px;
+  }
+   .mobile-popup {
+    right: 16px;
+    top: 64px;
+  }
+
+   .nav-btn {
+    display: none;
+  }
+}

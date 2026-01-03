@@ -1,0 +1,286 @@
+.cmp-wrapper {
+    width: 100%;
+    background: #fff;
+    padding: 80px 150px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Header Section */
+.cmp-header {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #004d25;
+}
+
+.cmp-divider {
+    display: block;
+    margin-bottom: 40px;
+    color: #032E15;
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.cmp-title {
+    font-size: 36px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Table Styling */
+.cmp-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    color: #555;
+}
+
+/* Column Widths */
+.cmp-table th,
+.cmp-table td {
+    padding: 15px 10px;
+    width: 20%;
+}
+
+/* Label Column (Leftmost) */
+.cmp-table .cmp-col-label {
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    width: 25%;
+}
+
+.cmp-table th:not(.cmp-col-label),
+.cmp-table td:not(.cmp-col-label) {
+     width: 18.75%; 
+}
+
+/* Header Row Images */
+.cmp-table thead th {
+    vertical-align: bottom;
+    padding-bottom: 20px;
+}
+
+.cmp-header-label {
+    vertical-align: middle !important;
+    padding-bottom: 15px !important;
+}
+
+.cmp-img-box {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 10px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 3px solid transparent; /* default */
+    transition: all 0.3s ease;
+}
+
+.cmp-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cmp-name {
+    display: block;
+    font-size: 12px;
+    font-weight: 300;
+    color: #666666;
+}
+
+/* Table Body Rows */
+.cmp-table tbody tr, .cmp-table thead tr {
+    border-bottom: 1px solid #666666;
+}
+
+.cmp-table tbody tr.cmp-row-last {
+    border-bottom: none;
+}
+
+.cmp-table td {
+    font-size: 15px;
+    color: #666666;
+    font-weight: 300;
+    vertical-align: middle;
+    transition: background-color 0.3s ease;
+}
+
+/* --- ACTIVE STATES (Unique Names) --- */
+
+/* Active Background */
+.cmp-table td.cmp-active {
+    background-color: #e6fcf0;
+    color: #666666;
+    font-weight: 300;
+    border-bottom: 2px dashed #322D2D !important;
+}
+
+.cmp-table thead tr th.cmp-active {
+    border-bottom: 2px dashed #322D2D !important;
+    background-color: #e6fcf0;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+/* Active Header Image Border */
+.cmp-table th.cmp-active .cmp-img-box {
+    background-color: #e6fcf0;
+    height: 88px;
+    width: 88px;
+    box-shadow: 0 4px 12px rgba(74, 222, 128, 0.3);
+}
+
+.cmp-table th.cmp-active .cmp-name {
+    color: #000000;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+/* Icon Styling */
+.cmp-icon {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+}
+
+.cmp-tick {
+    color: #004d25;
+}
+
+.cmp-tick-outline {
+    color: #777;
+}
+
+.cmp-cross {
+    color: #999;
+}
+
+/* Button */
+.cmp-btn-container {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.cmp-btn {
+    background-color: #004d25;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cmp-btn:hover {
+    background-color: #00381a;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .cmp-table th,
+    .cmp-table td {
+        padding: 10px 5px;
+        font-size: 13px;
+    }
+    .cmp-img-box {
+        width: 50px;
+        height: 50px;
+    }
+    .cmp-icon {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+
+  /* Wrapper spacing */
+  .cmp-wrapper {
+    padding: 40px 16px;
+  }
+
+  /* Header text scaling */
+  .cmp-divider {
+    font-size: 26px;
+    margin-bottom: 24px;
+  }
+
+  .cmp-title {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .cmp-header {
+    margin-bottom: 30px;
+  }
+
+  /* Make table scrollable */
+  .cmp-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Preserve column width */
+  .cmp-table th,
+  .cmp-table td {
+    min-width: 140px;
+    padding: 10px 6px;
+    font-size: 13px;
+  }
+
+  /* Label column readable */
+  .cmp-table .cmp-col-label {
+    min-width: 160px;
+    font-size: 14px;
+  }
+
+  /* Images scale nicely */
+  .cmp-img-box {
+    width: 56px;
+    height: 56px;
+  }
+
+  .cmp-name {
+    font-size: 11px;
+  }
+
+  /* Active column visuals */
+  .cmp-table th.cmp-active .cmp-img-box {
+    width: 54px;
+    height: 54px;
+  }
+
+  .cmp-table th.cmp-active .cmp-name {
+    font-size: 14px;
+  }
+
+  /* Icons */
+  .cmp-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Button spacing */
+  .cmp-btn-container {
+    margin-top: 40px;
+  }
+
+  .cmp-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+  }
+
+  .cmp-wrapper::after {
+    content: "← Swipe to compare →";
+    display: block;
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+  }
+}

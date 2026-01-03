@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTG – Live your best life</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <div class="top-section">
+    <div id="navbar-placeholder"></div>
+
+    <div id="article-placeholder"></div>
+  </div>
+
+  <div class="product-div">
+    <div class="product-container">
+      <!-- LEFT: IMAGE GALLERY -->
+      <div class="gallery">
+        <div class="main-image" id="mainImage">
+          <button class="nav left" onclick="prevSlide()">
+            <img src="assets/left.svg" />
+          </button>
+
+          <div class="dots" id="dots"></div>
+
+          <button class="nav right" onclick="nextSlide()">
+            <img src="assets/right.svg" />
+          </button>
+        </div>
+
+        <div class="thumbnails-container">
+          <div class="thumbnails" id="thumbnails">
+            <img src="assets/listed-img1.svg" onclick="changeImg(this)" alt="Thumbnail 1" />
+            <img src="assets/listed-img2.svg" onclick="changeImg(this)" alt="Thumbnail 2" />
+            <img src="assets/listed-img3.svg" onclick="changeImg(this)" alt="Thumbnail 3" />
+            <img src="assets/listed-img4.svg" onclick="changeImg(this)" alt="Thumbnail 4" />
+            <img src="assets/listed-img1.svg" onclick="changeImg(this)" alt="Thumbnail 1" />
+            <img src="assets/listed-img2.svg" onclick="changeImg(this)" alt="Thumbnail 2" />
+            <img src="assets/listed-img3.svg" onclick="changeImg(this)" alt="Thumbnail 3" />
+            <img src="assets/listed-img4.svg" onclick="changeImg(this)" alt="Thumbnail 4" />
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: DETAILS -->
+      <div class="details">
+        <h2>GTG Perfumes</h2>
+
+        <div class="rating">
+          <img src="assets/star.svg" />
+          <img src="assets/star.svg" />
+          <img src="assets/star.svg" />
+          <img src="assets/star.svg" />
+          <img src="assets/star.svg" />
+          <span>4.7 (999+ reviews)</span>
+        </div>
+
+        <p class="desc">
+          Experience the timeless allure backed by modern artistry, captured
+          in every bottle of our fragrances.
+        </p>
+
+        <!-- SUBSCRIPTION WRAPPER -->
+        <div class="subscription-box">
+          <div class="most-popular">Most Popular</div>
+
+          <!-- SINGLE -->
+          <div class="plan-cont">
+            <label class="plan active">
+              <input type="radio" name="plan" checked onchange="togglePlan('single')" />
+              <span class="plan-text"></span>Single Subscription</span>
+            </label>
+            <span class="price">$99.99 <del>$146</del></span>
+          </div>
+
+          <!-- SINGLE CONTENT -->
+          <div id="singlePlan" class="plan-content">
+            <h4>Choose a Fragrance</h4>
+
+            <div class="fragrance-grid">
+              <div class="frangrance-label active">
+                <span class="frag-badge">BEST-SELLER</span>
+                <div class="label-cont">
+                  <input type="radio" name="single1" checked />
+                  <span>Original</span>
+                </div>
+                <img src="assets/Image_grey.png" />
+              </div>
+
+              <div class="frangrance-label">
+                <div class="label-cont">
+                  <input type="radio" name="single1" />
+                  <span>Lily</span>
+                </div>
+                <img src="assets/Image_purple.png" />
+              </div>
+
+              <div class="frangrance-label">
+                <div class="label-cont">
+                  <input type="radio" name="single1" />
+                  <span>Rose</span>
+                </div>
+                <img src="assets/Image_orange.png" />
+              </div>
+            </div>
+
+            <h4>What’s Included:</h4>
+
+            <div class="include-box">
+              <div class="include-cont" id="first-cont">
+                <span>Every 30 Days</span>
+                <img src="assets/Image_grey.png" />
+              </div>
+              <div class="include-cont" id="second-cont">
+                <span>One Time <b>(Free)</b></span>
+                <div class="inline">
+                  <img src="assets/Image_grey.png" />
+                  <img src="assets/Image_purple.png" />
+                  <img src="assets/Image_orange.png" />
+                </div>
+              </div>
+            </div>
+
+            <ul class="benefits">
+              <li><img src="assets/verified.svg" /> 1 Bottle Shipped Monthly</li>
+              <li><img src="assets/verified.svg" /> <b>Free</b> Sampler for all fragrances</li>
+              <li><img src="assets/verified.svg" /> <b>50% OFF Shipping</b></li>
+              <li><img src="assets/verified.svg" /> Pause or Cancel Anytime After 3 Months</li>
+              <li><img src="assets/verified.svg" /> 28 Day Money Back Guarantee</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="subscription-box">
+          <!-- DOUBLE -->
+          <div class="plan-cont">
+            <label class="plan">
+              <input type="radio" name="plan" onchange="togglePlan('double')" />
+              <span>Double Subscription</span>
+            </label>
+            <span class="price">$169.99 <del>$246</del></span>
+          </div>
+
+          <!-- DOUBLE CONTENT -->
+          <div id="doublePlan" class="plan-content hidden">
+            <h4>Choose Fragrance 1</h4>
+            <div class="fragrance-grid">
+              <div class="frangrance-label active">
+                <span class="frag-badge">BEST-SELLER</span>
+                <div class="label-cont">
+                  <input type="radio" name="double1" checked />
+                  <span>Original</span>
+                </div>
+                <img src="assets/Image_grey.png" />
+              </div>
+
+              <div class="frangrance-label">
+                <div class="label-cont">
+                  <input type="radio" name="double1" />
+                  <span>Lily</span>
+                </div>
+                <img src="assets/Image_purple.png" />
+              </div>
+
+              <div class="frangrance-label">
+                <div class="label-cont">
+                  <input type="radio" name="double1" />
+                  <span>Rose</span>
+                </div>
+                <img src="assets/Image_orange.png" />
+              </div>
+            </div>
+
+            <h4>Choose Fragrance 2</h4>
+            <div class="fragrance-grid">
+              <div class="frangrance-label active">
+                <span class="frag-badge">BEST-SELLER</span>
+                <div class="label-cont">
+                  <input type="radio" name="double2" checked />
+                  <span>Original</span>
+                </div>
+                <img src="assets/Image_grey.png" />
+              </div>
+
+              <div class="frangrance-label">
+                <div class="label-cont">
+                  <input type="radio" name="double2" />
+                  <span>Lily</span>
+                </div>
+                <img src="assets/Image_purple.png" />
+              </div>
+
+              <div class="frangrance-label">
+                <div class="label-cont">
+                  <input type="radio" name="double2" />
+                  <span>Rose</span>
+                </div>
+                <img src="assets/Image_orange.png" />
+              </div>
+            </div>
+
+            <div class="included">
+              <h4>What’s Included</h4>
+
+              <div class="include-box">
+                <div class="include-cont" id="first-cont">
+                  <span>Every 30 Days</span>
+                  <img src="assets/Image_grey.png" />
+                </div>
+
+                <div class="include-cont" id="second-cont">
+                  <span>One Time <b>(Free)</b></span>
+                  <div class="inline">
+                    <img src="assets/Image_grey.png" />
+                    <img src="assets/Image_purple.png" />
+                    <img src="assets/Image_orange.png" />
+                  </div>
+                </div>
+              </div>
+
+              <ul class="benefits">
+                <li><img src="assets/verified.svg" /> 1 Bottle Shipped Monthly</li>
+                <li><img src="assets/verified.svg" /> Free Sampler For All Fragrances</li>
+                <li><img src="assets/verified.svg" /> 50% OFF Shipping</li>
+                <li><img src="assets/verified.svg" /> Pause or Cancel Anytime</li>
+                <li><img src="assets/verified.svg" /> 28 Day Money Back Guarantee</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <button class="add-cart" id="addToCart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="collection-section"></div>
+
+  <div id="table-section"></div>
+
+  <div id="footer-section"></div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
